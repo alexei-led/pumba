@@ -26,7 +26,7 @@ jobs:
   archfit:
     runs-on: ubuntu-latest
     steps:
-      - uses: coupling-dev/archfit-action@53e0c49d80627efa4262d7ee78c56dd6054a6e43 # v0.9.0
+      - uses: coupling-dev/archfit-action@6269d23e84f66aab36681b5dd8a5ec2ca793e623 # v0.10.1
         with:
           endpoint: "https://app.coupling.dev"
           audience: "https://app.coupling.dev"
