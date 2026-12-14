@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL com.gaiaadm.pumba.skip=true
 LABEL org.opencontainers.image.source="https://github.com/alexei-led/pumba"
